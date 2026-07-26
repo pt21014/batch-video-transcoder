@@ -1,0 +1,3 @@
+# Runtime: Python standard library only (tkinter, subprocess, threading, pathlib).
+# Build-time only — for packaging the standalone Windows .exe:
+pyinstaller>=6.0
